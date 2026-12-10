@@ -58,7 +58,7 @@ The module has been tested with:
 ## File Structure
 
 ```
-data_entry_log_v1.1.2/
+data_entry_log_v1.1.3/
 ├── config.json              # Module configuration and settings
 ├── DataEntryLogModule.php   # Main module class with hooks
 ├── index.php                # Main UI page

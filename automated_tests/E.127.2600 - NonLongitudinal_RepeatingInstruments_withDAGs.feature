@@ -18,22 +18,22 @@ Feature: E.127.2600 - NonLongitudinal_RepeatingInstruments_withDAGS
     And I click on the button labeled "Disable"
     Then I should see "Disable module?"
     When I click on the button labeled "Disable module"
-    Then I should NOT see "Data Entry Log - v1.1.2"
+    Then I should NOT see "Data Entry Log - v1.1.3"
     When I click on the button labeled "Enable a module"
     And I wait for 2 seconds
     Then I should see "Available Modules"
     And I click on the button labeled "Enable" in the row labeled "Data Entry Log"
     And I wait for 1 second
     And I click on the button labeled "Enable"
-    Then I should see "Data Entry Log - v1.1.2"
+    Then I should see "Data Entry Log - v1.1.3"
  
   Scenario: Enable external module in project
     Given I create a new project named "E.127.2600" by clicking on "New Project" in the menu bar, selecting "Practice / Just for fun" from the dropdown, choosing file "fixtures/cdisc_files/ProjectTypes/NonLongitudinal_RepeatingInstruments_withDAGs.xml", and clicking the "Create Project" button
     And I click on the second link labeled "Manage"
     Then I should see "External Modules - Project Module Manager"
     When I click on the button labeled "Enable a module"
-    And I click on the button labeled "Enable" in the row labeled "Data Entry Log - v1.1.2"
-    Then I should see "Data Entry Log - v1.1.2"
+    And I click on the button labeled "Enable" in the row labeled "Data Entry Log - v1.1.3"
+    Then I should see "Data Entry Log - v1.1.3"
 
     # Add User Test_User1 with 'Project Setup & Design' rights
     Given I click on the link labeled "User Rights"
@@ -195,11 +195,11 @@ Feature: E.127.2600 - NonLongitudinal_RepeatingInstruments_withDAGS
     Then I should see "No data available in table"
     And I click on the second link labeled "Manage"
     Then I should see "External Modules - Project Module Manager"
-    And I should see "Data Entry Log - v1.1.2"
+    And I should see "Data Entry Log - v1.1.3"
     When I click on the button labeled "Disable"
     Then I should see "Disable module?"
     When I click on the button labeled "Disable module"
-    Then I should NOT see "Data Entry Log - v1.1.2"
+    Then I should NOT see "Data Entry Log - v1.1.3"
 
     # Disable external module in Control Center
     Given I click on the link labeled "Control Center"
@@ -207,7 +207,7 @@ Feature: E.127.2600 - NonLongitudinal_RepeatingInstruments_withDAGS
     And I click on the button labeled "Disable"
     Then I should see "Disable module?"
     When I click on the button labeled "Disable module"
-    Then I should NOT see "Data Entry Log - v1.1.2"
+    Then I should NOT see "Data Entry Log - v1.1.3"
     And I logout
 
     # Verify no exceptions are thrown in the system
